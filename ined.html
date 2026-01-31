@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Italian Shoes — Crafted in Italy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background:#fff;
+  color:#111;
+  line-height:1.4;
+  overflow-x:hidden;
+}
+
+section { padding:120px 8%; }
+
+h1 {
+  font-size:clamp(42px,6vw,76px);
+  font-weight:500;
+  letter-spacing:-0.03em;
+  margin-bottom:20px;
+}
+
+h2 {
+  font-size:clamp(28px,4vw,46px);
+  font-weight:500;
+  letter-spacing:-0.02em;
+  margin-bottom:20px;
+}
+
+p {
+  font-size:18px;
+  color:#555;
+  max-width:720px;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:32px;
+  padding:14px 32px;
+  border-radius:30px;
+  background:#111;
+  color:#fff;
+  text-decoration:none;
+  font-size:16px;
+  transition:0.4s;
+}
+
+.btn:hover {
+  background:#333;
+  transform:translateY(-2px);
+}
+
+/* language switch */
+.lang {
+  position:fixed;
+  top:20px;
+  right:30px;
+  font-size:14px;
+}
+
+.lang span {
+  cursor:pointer;
+  margin-left:10px;
+  color:#888;
+}
+
+.lang .active { color:#111; font-weight:500; }
+
+/* hero */
+.hero {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  background:#f5f5f7;
+  animation:fadeUp 1.2s ease;
+}
+
+/* features */
+.features {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+  margin-top:60px;
+}
+
+.feature { animation:fadeUp 1s ease; }
+
+.feature h3 {
+  font-size:20px;
+  font-weight:500;
+  margin-bottom:8px;
+}
+
+/* image section */
+.image-block {
+  background:#000;
+  color:#fff;
+  text-align:center;
+}
+
+.image-block img {
+  width:100%;
+  max-width:900px;
+  margin:60px auto 0;
+  display:block;
+  border-radius:20px;
+}
+
+/* products */
+.products {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+  margin-top:60px;
+}
+
+.product {
+  animation:fadeUp 1s ease;
+}
+
+.product img {
+  width:100%;
+  border-radius:18px;
+  margin-bottom:16px;
+}
+
+.product h3 {
+  font-size:20px;
+  font-weight:500;
+}
+
+.price {
+  color:#777;
+  margin:6px 0 14px;
+}
+
+/* footer */
+footer {
+  background:#f5f5f7;
+  padding:80px 8%;
+  text-align:center;
+  color:#666;
+  font-size:15px;
+}
+
+/* animations */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(40px); }
+  to { opacity:1; transform:translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="lang">
+  <span id="en" class="active" onclick="setLang('en')">EN</span>
+  <span id="it" onclick="setLang('it')">IT</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1 data-en="Shoes crafted in Italy." data-it="Scarpe create in Italia."></h1>
+    <p data-en="Minimalism. Comfort. Character. Handcrafted beyond trends."
+       data-it="Minimalismo. Comfort. Carattere. Fatto a mano oltre le mode."></p>
+    <a href="#collection" class="btn" data-en="View Collection" data-it="Scopri la collezione"></a>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section>
+  <h2 data-en="Philosophy" data-it="Filosofia"></h2>
+  <p data-en="We removed everything unnecessary. What remains is shape, materials, and feeling."
+     data-it="Abbiamo eliminato il superfluo. Rimangono forma, materiali e sensazioni."></p>
+
+  <div class="features">
+    <div class="feature">
+      <h3 data-en="Made in Italy" data-it="Made in Italy"></h3>
+      <p>Civitanova Marche</p>
+    </div>
+    <div class="feature">
+      <h3 data-en="Premium Leather" data-it="Pelle Premium"></h3>
+      <p data-en="Natural materials" data-it="Materiali naturali"></p>
+    </div>
+    <div class="feature">
+      <h3 data-en="Everyday Comfort" data-it="Comfort Quotidiano"></h3>
+      <p data-en="Designed to wear all day" data-it="Pensate per tutto il giorno"></p>
+    </div>
+    <div class="feature">
+      <h3 data-en="Limited Batches" data-it="Produzione Limitata"></h3>
+      <p data-en="No mass market" data-it="Non di massa"></p>
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE -->
+<section class="image-block">
+  <h2 data-en="Design that lasts." data-it="Design che dura."></h2>
+  <p data-en="Every line has purpose." data-it="Ogni linea ha un senso."></p>
+  <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77" alt="Italian shoes">
+</section>
+
+<!-- COLLECTION -->
+<section id="collection">
+  <h2 data-en="Collection" data-it="Collezione"></h2>
+
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
+      <h3>Model One</h3>
+      <div class="price">€189</div>
+      <a class="btn" href="https://wa.me/0000000000">Buy</a>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f">
+      <h3>Model Two</h3>
+      <div class="price">€209</div>
+      <a class="btn" href="https://wa.me/0000000000">Buy</a>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1529810313688-44ea1c2d81d0">
+      <h3>Model Three</h3>
+      <div class="price">€229</div>
+      <a class="btn" href="https://wa.me/0000000000">Buy</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Italian Shoes © 2026<br>Crafted in Italy
+</footer>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+  document.getElementById('en').classList.remove('active');
+  document.getElementById('it').classList.remove('active');
+  document.getElementById(lang).classList.add('active');
+}
+setLang('en');
+</script>
+
+</body>
+</html>
